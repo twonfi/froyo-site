@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    font-family: Roboto, sans-serif;
+    background-color: #f0ffff;
+}
+
+nav {
+    background-color: #8f004a;
+    border-bottom: solid 10px #5c002f;
+}
+
+nav ul {
+    margin: 0;
+    padding: 2em;
+}
+
+nav li {
+    list-style-type: none;
+    display: inline;
+
+    a {
+        color: white;
+        text-decoration: none;
+        padding: 1em;
+        margin: 0 0.5em;
+        background-color: #E00B20;
+        border-radius: 16px;
+    }
+
+    a:hover {
+        border-radius: 8px;
+        background-color: #9e0917;
+    }
+}
+
+#h1-bg {
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/f/fa/Blueberry_frozen_yoghurt_%284937999312%29.jpg');
+    height: 25em;
+}
+
+h1 {
+    color: #bbb;
+    text-align: center;
+    padding-top: 2em;
+    margin: 0;
+}
+
+#h1-text-froyo {
+    color: white;
+}
+
+#h1-text-not:hover {
+    font-weight: bolder;
+    text-transform: uppercase;
+    color: white;
+}
+
+main {
+    margin: 0 2em;
+    text-align: center;
+}
+
+blockquote {
+    font-style: italic;
+}
+
+blockquote::before {
+    content: '"';
+    font-size: 2em;
+    font-style: normal;
+    text-align: left;
+    display: block;
+}
+
+blockquote::after {
+    content: '"';
+    font-size: 2em;
+    font-style: normal;
+    text-align: right;
+    display: block;
+}
+
+article {
+    margin: 3em;
+    padding: 1em;
+    text-align: left;
+    border: solid 7.5px #E00B20;
+    border-radius: 15px;
+}
+
+.ar-l {
+    margin-right: auto;
+    width: 50%;
+}
+
+.ar-r {
+    margin-left: auto;
+    width: 50%;
+}
+
+footer {
+    padding: 3em;
+    background-color: #8f004a;
+    color: white;
+    border-top: solid 10px #5c002f;
+
+    a {
+        color: white;
+    }
+}
